@@ -1,0 +1,88 @@
+{
+ "description": "TIP-04 mini, SERVO variant: 180/145/110 mm links, 623ZZ joints, 40 g tip mass; JMC iHSV42-40-07-24 integrated AC servo (78 W, 24 V, NEMA 17 flange, 5 mm shaft) set to 400 pulses/rev, GT2 20T; 600 mm 2020 rail. Masses ESTIMATED. Measure before enabling motion.",
+ "hardware_parameters_measured": false,
+ "length_m": [
+  0.18,
+  0.145,
+  0.11
+ ],
+ "mass_kg": [
+  0.01728,
+  0.0165,
+  0.04803
+ ],
+ "com_m": [
+  0.11604,
+  0.09446,
+  0.09771
+ ],
+ "inertia_kgm2": [
+  0.0001073,
+  6.811e-05,
+  5.432e-05
+ ],
+ "joint_damping_Nms": [
+  3e-05,
+  3e-05,
+  3e-05
+ ],
+ "gravity": 9.80665,
+ "sample_s": 0.004,
+ "cart_mass_kg": 0.11,
+ "drive": {
+  "type": "servo",
+  "note": "JMC iHSV42-40-07-24 integrated AC servo (ordered from Oyostepper): 78 W, 0.185 N m rated, 4000 rpm rated, 5200 rpm max. Peak modelled at the default 200% torque limit. Rotor inertia ASSUMED 80 g cm^2 (not published). Electronic gear P03-09 = 400 pulses/rev.",
+  "pulley_pitch_radius_m": 0.006366197723675814,
+  "supply_V": 24.0,
+  "rated_torque_Nm": 0.185,
+  "peak_torque_Nm": 0.37,
+  "rated_speed_rpm": 4000,
+  "max_speed_rpm": 5200,
+  "rotor_inertia_kgm2": 8e-06,
+  "reflected_mass_kg": 0.19739208802178712,
+  "friction_N": 0.8,
+  "thermal_tau_s": 5.0,
+  "pulses_per_rev": 400
+ },
+ "limits": {
+  "accel_mps2": 25.0,
+  "speed_mps": 1.3,
+  "travel_m": 0.15,
+  "soft_travel_m": 0.185,
+  "cable_turns_rad": 5.5,
+  "hard_travel_m": 0.205,
+  "brake_accel_mps2": 30.0
+ },
+ "q_diagonal": [
+  2000,
+  2,
+  900,
+  9,
+  1100,
+  9,
+  1400,
+  9
+ ],
+ "r_input": 0.02,
+ "joint_coulomb_Nm": [
+  2e-05,
+  2e-05,
+  2e-05
+ ],
+ "friction_note": "Target after bearing prep (623ZZ, shields removed, degreased, one drop of light oil) with 40 AWG wire loops. Target 0.02 mN m per joint (measure with the free-swing test). The mini is friction-limited: above ~0.03 mN m the upright balance settles into a visible wobble.",
+ "r_balance": 0.02,
+ "q_integral": 2000,
+ "track_scale": [
+  5,
+  5,
+  2,
+  1,
+  2,
+  1,
+  2,
+  1
+ ],
+ "kf_accel_noise": 1.0,
+ "encoder_counts": 4096,
+ "r_balance_design": 0.08
+}

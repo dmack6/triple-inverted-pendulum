@@ -1,0 +1,38 @@
+{
+  "date": "YYYY-MM-DD",
+  "note": "Fill with actual link measurements and separate J1/J2/J3 friction logs, including wiring",
+  "links": [
+    {
+      "axis_to_axis_m": 0.18,
+      "mass_kg": 0.0,
+      "com_from_top_axis_m": 0.0,
+      "inertia_kgm2": 0.0
+    },
+    {
+      "axis_to_axis_m": 0.145,
+      "mass_kg": 0.0,
+      "com_from_top_axis_m": 0.0,
+      "inertia_kgm2": 0.0
+    },
+    {
+      "axis_to_axis_m": 0.11,
+      "mass_kg": 0.0,
+      "com_from_top_axis_m": 0.0,
+      "inertia_kgm2": 0.0
+    }
+  ],
+  "joint_friction": {
+    "coulomb_Nm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "damping_Nms": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "measured_on_actual_joints": false
+  },
+  "cart_mass_kg": 0
+}

@@ -1,0 +1,6 @@
+node_modules/
+__pycache__/
+*.pyc
+tests/firmware_parity/rec.txt
+tests/firmware_parity/replay
+tests/firmware_parity/replay.exe
