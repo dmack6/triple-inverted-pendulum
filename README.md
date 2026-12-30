@@ -1,6 +1,6 @@
 # Triple inverted pendulum: printed parts (budget build)
 
-All parts come from one parametric file, `pendulum.scad`. The STLs in `stl/` are ready to slice.
+All parts come from one parametric file, `pendulum.scad`. The STLs in this folder are ready to slice.
 To change a size (dowel diameter, bearing fit, encoder board size), edit the values at the top and re-export:
 
     openscad -D 'part="link_top"' -o link_top.stl pendulum.scad
